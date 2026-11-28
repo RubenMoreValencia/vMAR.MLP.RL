@@ -1,0 +1,18 @@
+Package: vMAR.MLP.RL
+Type: Package
+Title: Reinforcement Learning Contracts for Differential Neural Networks
+Version: 0.0.1
+Authors@R: person("Rubén Alexander", "More Valencia", role = c("aut", "cre"), email = "ruben@example.org")
+Description: Experimental opt-in reinforcement learning contracts for
+    observable differential neural networks. Provides transition validation,
+    Bellman targets, deterministic policies, bounded experience replay,
+    environment episodes and frozen-target differential updates through
+    vMAR.MLP. No general policy advantage is asserted.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: vMAR.MLP
+Suggests: testthat (>= 3.0.0), roxygen2
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

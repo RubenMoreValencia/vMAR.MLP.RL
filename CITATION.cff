@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the experimental vMAR.MLP.RL extension, please cite this software."
+type: software
+title: "vMAR.MLP.RL: Experimental reinforcement learning for the DSNeuralRNAS ecosystem"
+authors:
+  - family-names: More Valencia
+    given-names: Rubén Alexander
+version: 0.0.1
+license: MIT
+abstract: >-
+  Optional C23 and R reinforcement learning extension to vMAR.MLP,
+  with a complete native C23-backed Python consumer, documented
+  learning trajectories and fixed-policy evaluation.

@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+find_dependency(vMARMLP CONFIG REQUIRED)
+include("${CMAKE_CURRENT_LIST_DIR}/vMARMLPRLTargets.cmake")
+check_required_components(vMARMLPRL)

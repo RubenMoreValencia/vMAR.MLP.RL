@@ -1,0 +1,13 @@
+build*/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.pyc
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.Rcheck/
+*.tar.gz
+.DS_Store
